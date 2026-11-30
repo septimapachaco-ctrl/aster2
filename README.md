@@ -21,5 +21,12 @@ Todos los botones abren WhatsApp al +54 9 3873 64-4198. Se cambia en `WHATSAPP_N
 ## Blog
 Listado en `blog/index.html`; cada nota en `blog/nombre-de-la-nota/index.html`. Para sumar una, duplicá la carpeta de una nota, editá el contenido y agregá su tarjeta en `blog/index.html` (y en el bloque Blog de `index.html`).
 
+## Reseñas de Google
+Las tarjetas se generan desde `REVIEWS` en `main.js` (texto, estrellas y nombre). El botón "Ver todas nuestras reseñas en Google" usa `GOOGLE_REVIEWS_URL`: reemplazarlo por el link del Perfil de Empresa de Aster.
+
 ## Pendiente de completar con contenido real
-Logos de marcas, casos de proyectos con imágenes, fotos y nombres del equipo, testimonios autorizados. Conviene reemplazar los logos recortados de `assets/` por los SVG originales.
+- Logos de marcas (hoy se muestran los nombres en texto). Conviene reemplazar los logos recortados de `assets/` por los SVG originales.
+- Imágenes del caso Abasto El Moro (frame de video en carnicería, post de Meta Ads, foto de distribuidora o atención).
+- Segundo caso (diseño web): definir Formar o Sinergia y completar sus datos.
+- Fotos del equipo, reseñas reales de Google y link al perfil.
+- Imágenes de las notas del blog (la imagen recomendada está como comentario en cada nota).

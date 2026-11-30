@@ -20,6 +20,36 @@ document.querySelectorAll('.service__link[data-service]').forEach((a) => {
   a.rel = 'noopener';
 });
 
+// Reseñas de Google
+// Enlace al perfil de Agencia Aster en Google (Perfil de Empresa → "Pedir reseñas" o link de Maps).
+const GOOGLE_REVIEWS_URL = 'https://www.google.com/search?q=Agencia+Aster+Salta';
+// Copiar acá reseñas reales tal como aparecen en Google: texto, estrellas (1 a 5) y nombre.
+const REVIEWS = [
+  { text: 'Texto de una reseña real de Google.', rating: 5, author: 'Nombre de quien la escribió' },
+  { text: 'Texto de una reseña real de Google.', rating: 5, author: 'Nombre de quien la escribió' },
+  { text: 'Texto de una reseña real de Google.', rating: 5, author: 'Nombre de quien la escribió' },
+];
+
+const escapeHtml = (t) => String(t).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const reviewsEl = document.getElementById('reviews');
+if (reviewsEl) {
+  reviewsEl.innerHTML = REVIEWS.map((r) => {
+    const n = Math.max(0, Math.min(5, Math.round(r.rating)));
+    const stars = '★'.repeat(n) + `<span class="off">${'★'.repeat(5 - n)}</span>`;
+    return `<figure class="quote reveal">
+      <div class="quote__stars" role="img" aria-label="${n} de 5 estrellas">${stars}</div>
+      <blockquote>“${escapeHtml(r.text)}”</blockquote>
+      <figcaption><strong>${escapeHtml(r.author)}</strong>
+        <span class="quote__source">Reseña en Google</span></figcaption>
+    </figure>`;
+  }).join('');
+}
+document.querySelectorAll('.js-google-reviews').forEach((a) => {
+  a.href = GOOGLE_REVIEWS_URL;
+  a.target = '_blank';
+  a.rel = 'noopener';
+});
+
 // Header: fondo al hacer scroll
 const header = document.querySelector('.header');
 const onScroll = () => header.classList.toggle('is-scrolled', window.scrollY > 24);

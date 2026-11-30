@@ -270,7 +270,7 @@ h3 { font-weight: 700; font-size: 1.3rem; font-variation-settings: "wdth" 100, "
 .tags li { padding: 6px 12px; border-radius: 999px; font-size: .82rem; font-weight: 600; background: rgba(0,163,255,.1); color: var(--blue); }
 
 /* Equipo */
-.team__grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+.team__grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 20px; }
 .member__photo {
   aspect-ratio: 4 / 5; border-radius: var(--radius); margin-bottom: 16px; position: relative; overflow: hidden;
   background: linear-gradient(170deg, var(--surface), #DDE3FA);
@@ -279,7 +279,18 @@ h3 { font-weight: 700; font-size: 1.3rem; font-variation-settings: "wdth" 100, "
   content: ""; position: absolute; inset: 0; background: url("assets/isotipo.png") center / 30% no-repeat; opacity: .12;
 }
 .member h3 { font-size: 1.2rem; }
-.member p { color: var(--sky); font-weight: 600; font-size: .95rem; }
+.member p { font-size: .92rem; line-height: 1.5; }
+.member p + p { margin-top: 6px; }
+.member__role { color: var(--blue); font-weight: 700; }
+.member__skills { color: var(--sky); font-weight: 600; }
+.member__desc { color: var(--muted); }
+.member h3 + p { margin-top: 4px; }
+
+/* Títulos que no se cortan */
+.nowrap { white-space: nowrap; }
+@media (min-width: 901px) {
+  .h2--oneline { white-space: nowrap; font-size: clamp(2.2rem, 4.4vw, 3.6rem); }
+}
 
 /* Testimonios */
 .testimonials { padding-top: 0; }
@@ -289,6 +300,11 @@ h3 { font-weight: 700; font-size: 1.3rem; font-variation-settings: "wdth" 100, "
 .quote blockquote { margin: 0; font-size: 1.15rem; font-weight: 500; line-height: 1.45; }
 .quote figcaption { font-size: .92rem; color: var(--muted); }
 .quote figcaption strong { color: var(--ink); }
+.quote__stars { color: #F5B400; font-size: 1.1rem; letter-spacing: 2px; }
+.quote__stars .off { color: var(--line); }
+.quote__source { display: flex; align-items: center; gap: 6px; margin-top: 4px; font-size: .82rem; }
+.reviews__more { margin-top: 32px; text-align: center; }
+.reviews__more .btn { gap: 10px; }
 
 /* FAQ */
 .faq { background: var(--surface); }
@@ -314,7 +330,7 @@ h3 { font-weight: 700; font-size: 1.3rem; font-variation-settings: "wdth" 100, "
 .cta { position: relative; isolation: isolate; color: var(--white); padding: clamp(96px, 13vw, 160px) 0; text-align: center; }
 .cta__inner { display: flex; flex-direction: column; align-items: center; }
 .cta__mark { width: 64px; margin-bottom: 28px; }
-.cta h2 { max-width: 16ch; }
+.cta h2 { max-width: none; }
 .cta .hero__lead { margin-inline: auto; margin-bottom: 40px; }
 
 /* Footer */
@@ -402,7 +418,7 @@ h3 { font-weight: 700; font-size: 1.3rem; font-variation-settings: "wdth" 100, "
 /* ---------- Responsive ---------- */
 @media (max-width: 1080px) {
   .services__grid, .pains__grid, .quotes { grid-template-columns: repeat(2, 1fr); }
-  .team__grid { grid-template-columns: repeat(2, 1fr); }
+  .team__grid { grid-template-columns: repeat(3, 1fr); }
   .steps { grid-template-columns: 1fr; gap: 0; }
   .steps::before { top: 28px; bottom: 28px; left: 27px; right: auto; width: 2px; height: auto; background: linear-gradient(180deg, var(--cyan), var(--sky), var(--blue)); }
   .step { display: grid; grid-template-columns: 56px 1fr; column-gap: 22px; padding-bottom: 28px; }
@@ -441,4 +457,7 @@ h3 { font-weight: 700; font-size: 1.3rem; font-variation-settings: "wdth" 100, "
   .case__facts div { grid-template-columns: 1fr; gap: 4px; }
   .footer__inner { grid-template-columns: 1fr; }
   .marquee__track li { font-size: 1.3rem; }
+  .team__grid { grid-template-columns: repeat(2, 1fr); }
 }
+@media (max-width: 420px) { .team__grid { grid-template-columns: 1fr; } }
+@media (max-width: 700px) { .br-desk { display: none; } }
