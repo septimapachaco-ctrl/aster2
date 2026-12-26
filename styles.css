@@ -464,7 +464,7 @@ h3 { font-weight: 700; font-size: 1.3rem; font-variation-settings: "wdth" 100, "
 @media (max-width: 700px) { .br-desk { display: none; } }
 
 /* ---------- Proyectos: tarjetas, página de proyectos y logos de marcas ---------- */
-.marquee__track li img { height: 44px; width: auto; max-width: 200px; object-fit: contain; display: block; }
+.marquee__track li img { height: 30px; width: auto; max-width: 170px; object-fit: contain; display: block; }
 .case h2.case__title { font-size: clamp(1.5rem, 2.6vw, 2.1rem); font-weight: 800; font-variation-settings: "wdth" 75, "opsz" 36; line-height: 1.05; }
 .case__media--photo { display: block; aspect-ratio: 4 / 5; border-radius: var(--radius); overflow: hidden; }
 .case__media--photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
