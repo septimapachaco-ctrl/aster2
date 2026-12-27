@@ -24,11 +24,7 @@ document.querySelectorAll('.service__link[data-service]').forEach((a) => {
 // Enlace al perfil de Agencia Aster en Google (Perfil de Empresa → "Pedir reseñas" o link de Maps).
 const GOOGLE_REVIEWS_URL = 'https://www.google.com/search?q=Agencia+Aster+Salta';
 // Copiar acá reseñas reales tal como aparecen en Google: texto, estrellas (1 a 5) y nombre.
-const REVIEWS = [
-  { text: 'Texto de una reseña real de Google.', rating: 5, author: 'Nombre de quien la escribió' },
-  { text: 'Texto de una reseña real de Google.', rating: 5, author: 'Nombre de quien la escribió' },
-  { text: 'Texto de una reseña real de Google.', rating: 5, author: 'Nombre de quien la escribió' },
-];
+const REVIEWS = []; // Cargar reseñas reales de Google acá (texto, estrellas 1 a 5, nombre).
 
 const escapeHtml = (t) => String(t).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const reviewsEl = document.getElementById('reviews');
