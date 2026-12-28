@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://agenciaaster.com/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://agenciaaster.com/servicios/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://agenciaaster.com/proyectos/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://agenciaaster.com/blog/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://agenciaaster.com/blog/cuando-conviene-invertir-meta-ads/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://agenciaaster.com/blog/por-que-empresa-necesita-pagina-web/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://agenciaaster.com/blog/que-incluye-manejo-redes-sociales-empresas/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.7</priority>
+  </url>
+</urlset>

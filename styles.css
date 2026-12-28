@@ -501,3 +501,9 @@ h3 { font-weight: 700; font-size: 1.3rem; font-variation-settings: "wdth" 100, "
 .gallery__item img { width: 100%; height: 100%; object-fit: cover; display: block; }
 @media (max-width: 700px) { .gallery { grid-template-columns: 1fr 1fr; } .brand-head { gap: 14px; } .brand-logo { height: 48px; } }
 .brand-logo { background: #fff; padding: 8px 12px; border-radius: 12px; box-sizing: content-box; }
+
+/* Caso con imagen de proporción natural: el contenedor toma el tamaño de la imagen */
+.case__media.case__media--fit { display: block; aspect-ratio: auto; overflow: hidden; }
+.case__media.case__media--fit img { display: block; width: 100%; height: auto; }
+.gallery__item--natural { aspect-ratio: auto; }
+.gallery__item--natural img { height: auto; }
