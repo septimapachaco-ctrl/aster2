@@ -4,6 +4,12 @@
 
 ## Servicios
 - [Servicios](https://agenciaaster.com/servicios/): redes sociales, Meta Ads, diseño gráfico, diseño web, automatización de mensajes y fotografía + video.
+- [Redes sociales en Salta](https://agenciaaster.com/servicios/redes-sociales/)
+- [Meta Ads en Salta](https://agenciaaster.com/servicios/meta-ads/)
+- [Diseño gráfico en Salta](https://agenciaaster.com/servicios/diseno-grafico/)
+- [Diseño web en Salta (SEO y GEO)](https://agenciaaster.com/servicios/diseno-web/)
+- [Automatización de mensajes en Salta](https://agenciaaster.com/servicios/automatizaciones/)
+- [Fotografía y video en Salta (dron 4K)](https://agenciaaster.com/servicios/fotografia-video/)
 
 ## Proyectos y casos
 - [Proyectos y casos reales](https://agenciaaster.com/proyectos/): casos con marcas como Abasto El Moro, King Koil, Cancha Ya, Piaget, Farmacia Madre de Ciudades, Killary, De Primera y Corralón Don Coco.
