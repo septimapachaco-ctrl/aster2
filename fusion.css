@@ -214,3 +214,65 @@
   *, *::before, *::after { animation: none !important; }
   .scroll-led, .led-rail__runner { display: none; }
 }
+
+/* ---------- Tarjetas de servicio clicables ---------- */
+.service__cover {
+  position: absolute; inset: 0; z-index: 1; border-radius: inherit;
+}
+.service__cover:focus-visible { outline: 3px solid var(--sky); outline-offset: 3px; }
+.service .service__link, .service .service__more { position: relative; z-index: 2; }
+
+/* ---------- Menú: submenú de Servicios ---------- */
+.nav__item { position: relative; display: flex; align-items: center; }
+.nav__toggle {
+  appearance: none; background: none; border: 0; padding: 0; margin: 0; cursor: pointer;
+  font: inherit; font-weight: 500; font-size: .96rem; color: inherit; opacity: .9;
+  display: inline-flex; align-items: center; gap: 8px; position: relative;
+}
+.nav__toggle::after {
+  content: ""; position: absolute; left: 0; right: 100%; bottom: -4px; height: 2px;
+  background: var(--cyan); transition: right .25s ease;
+}
+.nav__toggle:hover::after, .nav__item.is-open .nav__toggle::after { right: 0; }
+.nav__caret {
+  width: 7px; height: 7px; border-right: 2px solid currentColor; border-bottom: 2px solid currentColor;
+  transform: translateY(-2px) rotate(45deg); transition: transform .25s ease;
+}
+.nav__item.is-open .nav__caret { transform: translateY(1px) rotate(225deg); }
+.submenu {
+  position: absolute; top: calc(100% + 16px); left: -16px; z-index: 60; min-width: 270px; margin: 0; padding: 10px; list-style: none;
+  background: var(--white); color: var(--ink); border: 1px solid var(--line); border-radius: 16px;
+  box-shadow: 0 24px 50px -20px rgba(4, 4, 74, .45);
+  opacity: 0; visibility: hidden; transform: translateY(8px);
+  transition: opacity .2s ease, transform .2s ease, visibility .2s ease;
+}
+.submenu::before { content: ""; position: absolute; left: 0; right: 0; top: -16px; height: 16px; }
+.nav__item:hover .submenu, .nav__item:focus-within .submenu, .nav__item.is-open .submenu {
+  opacity: 1; visibility: visible; transform: none;
+}
+.nav .submenu a:not(.btn) {
+  display: block; padding: 10px 14px; border-radius: 10px; opacity: 1; white-space: nowrap;
+  font-weight: 600; font-size: .95rem; color: var(--ink); text-decoration: none;
+}
+.nav .submenu a:not(.btn)::after { display: none; }
+.nav .submenu a:not(.btn):hover, .nav .submenu a:not(.btn):focus-visible { background: var(--surface); color: var(--blue); }
+.submenu li:first-child a { color: var(--sky); border-bottom: 1px solid var(--line); border-radius: 10px 10px 0 0; margin-bottom: 6px; }
+
+@media (max-width: 900px) {
+  .nav__item { display: block; border-bottom: 1px solid var(--line); }
+  .nav__toggle {
+    width: 100%; justify-content: space-between; padding: 14px 0; font-size: 1.05rem; color: var(--ink); opacity: 1;
+  }
+  .nav__toggle::after { display: none; }
+  .submenu {
+    position: static; display: none; min-width: 0; padding: 0 0 10px 12px; border: 0; border-radius: 0;
+    background: transparent; box-shadow: none; opacity: 1; visibility: visible; transform: none; transition: none;
+  }
+  .submenu::before { display: none; }
+  .nav__item.is-open .submenu { display: block; }
+  .nav .submenu a:not(.btn) { padding: 10px 0; border-bottom: 0; font-size: .98rem; color: var(--ink); }
+  .nav .submenu a:not(.btn):hover { background: none; }
+  .submenu li:first-child a { border-bottom: 0; margin-bottom: 0; color: var(--sky); }
+  .nav__item:hover .submenu { display: none; }
+  .nav__item.is-open:hover .submenu, .nav__item.is-open .submenu { display: block; }
+}

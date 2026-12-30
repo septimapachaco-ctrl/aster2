@@ -81,7 +81,18 @@
       </a>
 
       <nav class="nav" id="nav" aria-label="Principal">
-        <a href="../#servicios">Servicios</a>
+        <div class="nav__item">
+          <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="submenu-servicios">Servicios<span class="nav__caret" aria-hidden="true"></span></button>
+          <ul class="submenu" id="submenu-servicios">
+            <li><a href="../servicios/">Todos los servicios</a></li>
+            <li><a href="../servicios/redes-sociales/">Redes sociales</a></li>
+            <li><a href="../servicios/meta-ads/">Meta Ads</a></li>
+            <li><a href="../servicios/diseno-grafico/">Diseño gráfico</a></li>
+            <li><a href="../servicios/diseno-web/">Diseño web</a></li>
+            <li><a href="../servicios/automatizaciones/">Automatización de mensajes</a></li>
+            <li><a href="../servicios/fotografia-video/">Fotografía y video</a></li>
+          </ul>
+        </div>
         <a href="../#proyectos">Proyectos</a>
         <a href="../#como-trabajamos">Cómo trabajamos</a>
         <a href="../#nosotros">Nosotros</a>
@@ -116,6 +127,7 @@
 
         <div class="services__grid">
           <article class="service reveal" id="redes-sociales">
+            <a class="service__cover" href="redes-sociales/" aria-label="Ver la página de Redes sociales"></a>
             <div class="service__icon" aria-hidden="true">
               <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
             </div>
@@ -127,6 +139,7 @@
           </article>
 
           <article class="service reveal" id="meta-ads">
+            <a class="service__cover" href="meta-ads/" aria-label="Ver la página de Meta Ads"></a>
             <div class="service__icon" aria-hidden="true">
               <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.2" fill="currentColor"/></svg>
             </div>
@@ -138,6 +151,7 @@
           </article>
 
           <article class="service reveal" id="diseno-grafico">
+            <a class="service__cover" href="diseno-grafico/" aria-label="Ver la página de Diseño gráfico"></a>
             <div class="service__icon" aria-hidden="true">
               <svg viewBox="0 0 24 24"><path d="M4 20l4-1 11-11-3-3L5 16l-1 4Z"/><path d="M14 7l3 3"/></svg>
             </div>
@@ -149,6 +163,7 @@
           </article>
 
           <article class="service reveal" id="diseno-web">
+            <a class="service__cover" href="diseno-web/" aria-label="Ver la página de Diseño web"></a>
             <div class="service__icon" aria-hidden="true">
               <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/><circle cx="6" cy="6.5" r=".6" fill="currentColor"/><circle cx="8.2" cy="6.5" r=".6" fill="currentColor"/></svg>
             </div>
@@ -160,6 +175,7 @@
           </article>
 
           <article class="service reveal" id="automatizaciones">
+            <a class="service__cover" href="automatizaciones/" aria-label="Ver la página de Automatización de mensajes"></a>
             <div class="service__icon" aria-hidden="true">
               <svg viewBox="0 0 24 24"><path d="M4 5h16v10H9l-5 4V5Z"/><path d="M9 10h6"/></svg>
             </div>
@@ -171,6 +187,7 @@
           </article>
 
           <article class="service reveal" id="fotografia-video">
+            <a class="service__cover" href="fotografia-video/" aria-label="Ver la página de Fotografía y video"></a>
             <div class="service__icon" aria-hidden="true">
               <svg viewBox="0 0 24 24"><path d="M3 8h4l2-3h6l2 3h4v11H3V8Z"/><circle cx="12" cy="13" r="3.5"/></svg>
             </div>
